@@ -2,7 +2,7 @@
 
 Nons 功能插件：批量将本地 NCM 恢复为原始 MP3 或 FLAC，保留歌曲信息与内嵌封面，默认保存到原文件目录。
 
-- 权限：`ui`、`files:selected`；文件范围 `*`，无网络权限。
+- 权限：`ui`、`files:selected`；文件范围 `*`。网络能力默认开启，但当前转换完全在本地完成，不发网络请求。
 - 工具入口位于 Nons 的“工具”页面，也可从设置左侧打开。
 - 单文件上限 256MiB，每批最多 128 个；失败后继续，可重试失败项。
 
@@ -14,7 +14,7 @@ pnpm test
 pnpm build
 ```
 
-`pnpm build` 执行 TypeScript 检查、打包 `frontend/index.tsx`、校验产物并生成 `ncm-converter-<版本>.zip`。依赖 `@nonsplayer/plugin-sdk`；该 npm 包发布前无法安装依赖，首次推送前需先发布 SDK，并提交本目录的 `pnpm-lock.yaml`。
+`pnpm build` 执行 TypeScript 检查、打包 `frontend/index.tsx`、校验产物并生成 `ncm-converter-<版本>.zip`。开发依赖以 `file:../../Nons/packages/plugin-sdk` 引用 SDK，假定两个仓库并列检出为 `NonsPlayersProject/Nons` 与 `NonsPlayersProject/repos`，无需等待 SDK 发布；提交本目录的 `pnpm-lock.yaml`。
 
 ## 发布
 
