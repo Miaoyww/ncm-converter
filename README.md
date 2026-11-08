@@ -14,7 +14,7 @@ pnpm test
 pnpm build
 ```
 
-`pnpm build` 执行 TypeScript 检查、打包 `frontend/index.tsx`、校验产物并生成 `ncm-converter-<版本>.zip`。开发依赖以 `file:../../Nons/packages/plugin-sdk` 引用 SDK，假定两个仓库并列检出为 `NonsPlayersProject/Nons` 与 `NonsPlayersProject/repos`，无需等待 SDK 发布；提交本目录的 `pnpm-lock.yaml`。
+`pnpm build` 执行 TypeScript 检查、打包 `frontend/index.tsx`、校验产物并生成 `ncm-converter-<版本>.zip`。开发依赖使用 npm 发布的 `@nonsplayer/plugin-sdk@3.0.0`，无需检出 Nons 源码；提交本目录的 `pnpm-lock.yaml`。
 
 ## 发布
 
