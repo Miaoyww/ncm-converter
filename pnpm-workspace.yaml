@@ -1,2 +1,2 @@
 minimumReleaseAgeExclude:
-  - '@nonsplayer/plugin-sdk@3.0.0'
+  - '@nonsplayer/plugin-sdk@3.1.0'
